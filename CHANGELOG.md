@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Fixed the settings panel failing to open on IntelliJ 2026.3 and newer. The panel used SwingX's
+  `org.jdesktop.swingx.combobox.EnumComboBoxModel`, which the platform no longer ships, so building
+  the panel threw `NoClassDefFoundError`. It now uses the platform's own `com.intellij.ui.EnumComboBoxModel`.
+
 ## [4.11.0-243] - 2026-09-23
 
 <a href="https://github.com/krasa/FrameSwitcher/pull/49">Jump between projects via numbered shortcuts - by Alex Gerdov</a>

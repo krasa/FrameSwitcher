@@ -11,7 +11,7 @@ import com.intellij.openapi.keymap.ex.KeymapManagerEx;
 import com.intellij.openapi.keymap.impl.ui.EditKeymapsDialog;
 import com.intellij.openapi.ui.popup.JBPopupFactory;
 import com.intellij.openapi.vfs.VirtualFile;
-import org.jdesktop.swingx.combobox.EnumComboBoxModel;
+import com.intellij.ui.EnumComboBoxModel;
 
 import javax.swing.*;
 import javax.swing.table.AbstractTableModel;
